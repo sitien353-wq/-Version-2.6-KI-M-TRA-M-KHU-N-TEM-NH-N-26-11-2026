@@ -1,0 +1,2 @@
+# -Version-2.6-KI-M-TRA-M-KHU-N-TEM-NH-N-26-11-2026
+ (Version 2.6) KIỂM TRA MÃ KHUÔN &amp; TEM NHÃN”26/11/2026
